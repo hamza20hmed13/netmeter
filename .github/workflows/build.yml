@@ -16,7 +16,7 @@ jobs:
       - name: Unzip NetMeter.zip
         run: |
           mkdir -p extracted
-          unzip -q NetMeter.zip -d extracted
+          unzip -q "NetMeter (1).zip" -d extracted
           if [ -f "extracted/gradlew" ]; then
             echo "dir=extracted" >> "$GITHUB_OUTPUT"
           elif [ -f "extracted/NetMeter/gradlew" ]; then
